@@ -1,1 +1,0 @@
-Here everyone will be able to jot down their personal progress/notes/etc. 
