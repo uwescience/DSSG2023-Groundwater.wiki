@@ -60,4 +60,12 @@ scp ~/.ssh/<GITHUBKEYFILE>* dssg:~/.ssh
 
 Now you should be able to use git from the server command line to make changes to our repo on Github.
 
+If you want to make accessing Github even easier, add entries to the `~/.ssh/config` files on both your laptop and the server like:
+```
+Host github github.com
+Hostname github.com
+User git
+IdentityFile ~/.ssh/<GITHUBKEYFILE>
+```
+
 If you need to move very large files or keep whole directories of files in sync, then the `rsync` tool is a better choice than `scp`, but it's significantly more complex, so for simple things, `scp` works great.
