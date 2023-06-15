@@ -1,3 +1,17 @@
-GRACE DATE
+GRACE DATA
 
 * It only has gravity measurements; further data processing is requited to extract terrestrial water storage by region from this data
+* monthly and annual recordings; GRACE-F has sub-monthly and inter-annually recordings too
+
+Components of GRACE DATA 
+
+* groundwater, soil moisture, surface waters, snow, ice and permafrost as the primary components of TWS retrieved from GRACE gravity observations
+
+Uses
+
+* estimates of the rates
+ * of ice losses
+ * river discharge (the volume of water moving down a stream or river per unit of time) 
+ * snow mass (average amount of snow mass present during the winter season in regions located at high latitudes)
+
+* researchers used direct on-site measurements of soil moisture and snow water equivalent, as well as modeled data, to isolate groundwater storage changes from GRACE (Gravity Recovery and Climate Experiment) Total Water Storage (TWS) data. The combination of on site measurements and modeled data allowed for a more accurate estimation and understanding of groundwater storage changes. 
