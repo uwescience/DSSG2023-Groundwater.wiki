@@ -4,4 +4,4 @@ Here (for now), we will jot down relevant terminology to later be defined in det
 * surface water
 * aquifer 
 * water table
-* 
+* Evapotranspiration
