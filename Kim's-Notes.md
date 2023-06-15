@@ -8,3 +8,23 @@ AghaKouchak, A., Farahmand, A., Melton, F. S., Teixeira, J., Anderson, M. C., Wa
 
 *  To what degree can uncertainty from GRACE be quantified? Does it vary by region, time period, etc.?
 * GRACE is still new--it's crucial that GRACE be combined with other data sources and models for the most useful information. 
+
+# Questions I asked ChatGPT and it had to say: 
+
+*Kim* "How severe is overallocation in the CRB currently?"
+
+*ChatGPT*:  
+
+The overallocation of the Colorado River is a significant and pressing issue that poses serious challenges to the long-term sustainability of water resources in the region. Here are some key factors that highlight the severity of the overallocation problem:
+
+Legal Agreements and Water Rights: The Colorado River Compact of 1922, which allocated water rights among the seven basin states, was based on hydrological data from a period of relatively high river flows. As a result, the allocations exceeded the river's long-term average supply. Additionally, subsequent agreements and court decisions further allocated water, resulting in more water being allocated on paper than is reliably available.
+
+Increasing Demand: Population growth, agricultural needs, and industrial development have significantly increased water demand in the Colorado River Basin. The basin's population has steadily grown, putting additional strain on limited water resources. Moreover, agricultural activities, particularly in arid regions, require substantial amounts of water, further exacerbating the demand-supply gap.
+
+Drought Conditions: The Colorado River Basin has been experiencing prolonged and severe drought conditions over the past two decades. Reduced snowpack, decreased precipitation, and higher temperatures have contributed to reduced river flows. These drought conditions have led to decreased water availability, challenging the ability to meet the existing water allocations.
+
+Declining Water Levels in Reservoirs: The overallocation issue is evident in the declining water levels of major reservoirs in the basin, such as Lake Mead and Lake Powell. These reservoirs, which are critical for water storage and supply, have experienced significant declines in their storage capacity due to prolonged drought and increased demand. Low water levels in these reservoirs not only indicate the strain on the system but also trigger water shortage declarations and mandatory water use restrictions.
+
+Environmental Concerns: Overallocation of the Colorado River has detrimental effects on the basin's ecosystems and wildlife. Reduced flows and altered water levels can disrupt habitats, impact native species, and lead to the degradation of riparian areas. Maintaining adequate flows is crucial for preserving the ecological balance and biodiversity of the region.
+
+To address the seriousness of the overallocation problem, stakeholders in the basin are actively working on various water management strategies. These include conservation measures, water recycling and reuse, enhanced water efficiency, and exploring additional water sources. Collaborative efforts among the basin states, Native American tribes, and other stakeholders aim to find sustainable solutions to ensure the equitable and responsible use of Colorado River water resources.
