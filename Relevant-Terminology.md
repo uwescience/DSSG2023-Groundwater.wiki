@@ -1,0 +1,3 @@
+Here (for now), we will jot down relevant terminology to later be defined in detail. 
+* groundwater
+* freshwater
