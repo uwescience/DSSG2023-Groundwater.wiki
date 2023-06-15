@@ -18,11 +18,11 @@ There are thousands of extensions, but here are a few we will want to use in par
 * [Remote - SSH](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-ssh)
 * [Jupyter](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.jupyter)
 
-Once these are installed in VSCode, and you've done everything in the (SSH setup)[https://github.com/uwescience/DSSG2023-Groundwater/wiki/Tips-for-getting-set-up-using-the-server-over-ssh], the connecting to the `dssg` server should Just Work™
+Once these are installed in VSCode, and you've done everything in the [SSH setup](https://github.com/uwescience/DSSG2023-Groundwater/wiki/Tips-for-getting-set-up-using-the-server-over-ssh), the connecting to the `dssg` server should Just Work™
 
-Here's a [tutorial on using VSCode for remote development](https://code.visualstudio.com/docs/remote/ssh)
-Here's one for [using Jupyter in VSCode](https://code.visualstudio.com/docs/datascience/jupyter-notebooks)
+* Here's a [tutorial on using VSCode for remote development](https://code.visualstudio.com/docs/remote/ssh)
+* Here's one for [using Jupyter in VSCode](https://code.visualstudio.com/docs/datascience/jupyter-notebooks)
 
-And these things should work seemlessly together.
+And these things should work seamlessly together.
 
 ***Stay tuned for details on connecting to Jupyter with VSCode on the server!***
