@@ -9,7 +9,7 @@ AghaKouchak, A., Farahmand, A., Melton, F. S., Teixeira, J., Anderson, M. C., Wa
 *  To what degree can uncertainty from GRACE be quantified? Does it vary by region, time period, etc.?
 * GRACE is still new--it's crucial that GRACE be combined with other data sources and models for the most useful information. 
 
-# Questions I asked ChatGPT and it had to say: 
+# Questions I asked ChatGPT and what it had to say: 
 
 *Kim* "How severe is overallocation in the CRB currently?"
 
