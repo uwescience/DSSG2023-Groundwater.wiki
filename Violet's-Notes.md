@@ -1,0 +1,56 @@
+## Articles
+### Tapley, B. D. et al. (2019)
+
+* GRACE is good at measuring ice mass change, more accurate than other methods and gives more temporal resolution (monthly). Measurements in Antarctica are less accurate due to mass-redistribution induced by glacial-isostatic adjustment
+* GRACE can be combined with other datasets to infer the factors causing mass loss; relate changes in mass loss with global atmospheric circulation
+* GRACE can be used to track continental water mass change, serves as an indicator for climate models, predictor of the growth rate of CO2
+* GRACE can be used to identify and estimates groundwater depletion
+* GRACE model can be incorporated in climate models and increase early warning lead times
+* GRACE can be combined with Argo (ocean hydrographic profiles) to understand global sea-level budget and the source of sea level rise
+* GRACE can be combined with Argo (ocean hydrographic profiles) and other datasets to predict deep-ocean warming trends
+* GRACE can be used to measure ocean bottom pressure with accuracy and high temporal resolution
+* GRACE can be used to more accurately monitor drought by incorporating terrestrial water storage data
+* GRACE can be used to increase the lead times of early flood warnings by incorporating soil dryness
+
+### Castle et al. 2014
+* There's a lack of regulatory framework to manage groundwater withdrawals outside of "river aquifer" systems
+* Used GRACE data from 2004 to 2013
+* GRACE data's accuracy in terms of water storage can be assessed by comparing with the monthly storage changes computed from independent water budget analysis (regional precipitation data from PRISM), satellite-based evapotranspirtion from MODIS, and U.S. Reclamation dam releases accounting for each respective error rates
+* Water storage changes are computed as anomalies of terrestrial water storage in equivalent water height (mm, then converted to cubic km using the area of the study basins)
+* GRACE-based estimates of groundwater storage changes in Colorado River Basin area can be validated by comparing with monitoring wells located in the area (data from USGS Groundwater Climate Response Network and Arizona Department of Water Respurces)
+* CRB area is divided into Upper Basin and Lower Basin when examining water scarcity
+* Water losses in the Basin are dominated by the depletion of groundwater storage. 
+
+### AghaKouchak et al. 2015
+* Drought monitoring requires global perspective: regional variability in the global water cycle induces drought, regional drought has global consequences (food price)
+* Current way of drought monitoring: ground-based point observations or interpolated grids primarily from meterological and agricultural perspectives
+* Shortcomings of the current way of drought monitoring: globally, many areas used for agricultural production are not well instrumented; the available observations are not sufficient to capture the spatiotemporal variability of drought-related variables such as precipitation; observations from different meteorological stations have different record lengths and data quality
+* Drought severity is calculated by calculating the extent of an anomaly from the long-term environmental baseline
+* Indicators for drought monitoring that remote sensing can contribute to: meteorological(precipitation, soil moisture, groundwater and terrestrial water storage, evapotranspiration, snow), ecological (vegetation health and land cover)
+8 Researchers have developed multi-index drought models
+* Changes to groundwater = changes to Terrestrial Water Storage - changes to soil moisture - changes to snow water equivalent
+* What can GRACE do:
+1. monitoring ground water change: timespan is short, may not be sufficient for climatological drought assessment; relatively low spatial resolution (>150,000 km squared/pixel)
+2. solution: GRACE have been downscaled to higher resolutions via assimilation into land surface model using GRACE data assimilation system (GRACE-DAS) and the Catchment land surface model (CLSM)
+* Challenges with remote sensing: data continuity (satellites are designed for less than a decade of operaiton, not a problem for GRACE); data volumes (need infrastructure to store and serve data), data accessibility (need data scientists to process, curate, disseminate data)
+
+### Rodell and Reager 2022
+* Terrestrial water storage was ignored by twentieth-century hydrologists
+* GRACE was used to retrieve groundwater, soil moisture, surface water, snow, ice and permafrost
+* GRACE data needs to be analyzed with caution, need to remove potential errors and variations
+* GRACE has been used for grounwater depletion monitoring, accounting and prediction  of global water budget, validating land surface models,drought monitoring, 
+
+Thoughts
+1. How do water resources and agricultural decision-makers make decisions? How do they use GRACE data?
+
+## Terms
+
+* Groundwater
+* Surface Water
+* Land water/terrestrial water
+* River discharge
+* Meteorological drought: deficit in precipitation
+* agricultural drought: deficit in soil moisture
+* hydrological drought: deficit in runoff, groundwater, or total water storage
+* socioeconomic drought: considering water supply, demand, and social response 
+* Different perspectives of drought monitoring: meteorological, agricultural, hydrological, and ecological
