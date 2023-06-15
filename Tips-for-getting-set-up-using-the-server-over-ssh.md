@@ -46,3 +46,16 @@ ssh dssg
 ```
 No password required!
 
+### Copying files to/from the server
+
+With the above access set up, copying individual files to/from your laptop is simple.
+
+One thing you will probably want to do is copy your Github ssh keys to the server so you can push changes to our Github repo directly from the server.
+
+You can easily do this securely using the `scp` command:
+
+```bash
+scp ~/.ssh/<GITHUBKEYFILE>* dssg:~/.ssh
+```
+
+Now you should be able to use git from the server command line to make changes to our repo on Github.
