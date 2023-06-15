@@ -52,15 +52,13 @@ With the above access set up, copying individual files to/from your laptop is si
 
 One thing you will probably want to do is copy your Github ssh keys to the server so you can push changes to our Github repo directly from the server.
 
-You can easily do this securely using the `scp` command:
+You can easily do this securely using the `scp` command. If you need to move very large files or keep whole directories of files in sync, then the `rsync` tool is a better choice than `scp`, but it's significantly more complex, so for simple things like copying some key files, `scp` works great:
 
 ```bash
 scp ~/.ssh/<GITHUBKEYFILE>* dssg:~/.ssh
 ```
 
-Now you should be able to use git from the server command line to make changes to our repo on Github.
-
-If you want to make accessing Github even easier, add entries to the `~/.ssh/config` files on both your laptop and the server like:
+Once you've copied over your Github key files, if you want to make accessing Github even easier, add entries to the `~/.ssh/config` files on both your laptop and the server like:
 ```
 Host github github.com
 Hostname github.com
@@ -68,4 +66,8 @@ User git
 IdentityFile ~/.ssh/<GITHUBKEYFILE>
 ```
 
-If you need to move very large files or keep whole directories of files in sync, then the `rsync` tool is a better choice than `scp`, but it's significantly more complex, so for simple things, `scp` works great.
+With all of the above, you should be able to clone our repo on the server over ssh with:
+
+```bash
+git clone git@github.com:uwescience/DSSG2023-Groundwater.git
+```
