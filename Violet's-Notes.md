@@ -38,7 +38,7 @@
 * Terrestrial water storage was ignored by twentieth-century hydrologists
 * GRACE was used to retrieve groundwater, soil moisture, surface water, snow, ice and permafrost
 * GRACE data needs to be analyzed with caution, need to remove potential errors and variations
-* GRACE has been used for grounwater depletion monitoring, accounting and prediction  of global water budget, validating land surface models,drought monitoring, 
+* GRACE has been used for grounwater depletion monitoring, accounting and prediction  of global water budget, validating land surface models,drought monitoring, flood monitoring
 
 
 
