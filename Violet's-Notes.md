@@ -40,8 +40,7 @@
 * GRACE data needs to be analyzed with caution, need to remove potential errors and variations
 * GRACE has been used for grounwater depletion monitoring, accounting and prediction  of global water budget, validating land surface models,drought monitoring, 
 
-Thoughts
-1. How do water resources and agricultural decision-makers make decisions? How do they use GRACE data?
+
 
 ## Terms
 
