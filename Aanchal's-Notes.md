@@ -17,3 +17,5 @@ Uses
  * global assessments of groundwater storage changes from 2002
 
 * researchers used direct on-site measurements of soil moisture and snow water equivalent, as well as modeled data, to isolate groundwater storage changes from GRACE (Gravity Recovery and Climate Experiment) Total Water Storage (TWS) data. The combination of on site measurements and modeled data allowed for a more accurate estimation and understanding of groundwater storage changes. 
+
+* operational flood & drought monitoring
