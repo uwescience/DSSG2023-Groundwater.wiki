@@ -13,5 +13,7 @@ Uses
  * of ice losses
  * river discharge (the volume of water moving down a stream or river per unit of time) 
  * snow mass (average amount of snow mass present during the winter season in regions located at high latitudes)
+ * of ground water depletion in India, America, China, and so on
+ * global assessments of groundwater storage changes from 2002
 
 * researchers used direct on-site measurements of soil moisture and snow water equivalent, as well as modeled data, to isolate groundwater storage changes from GRACE (Gravity Recovery and Climate Experiment) Total Water Storage (TWS) data. The combination of on site measurements and modeled data allowed for a more accurate estimation and understanding of groundwater storage changes. 
