@@ -5,3 +5,4 @@ Here (for now), we will jot down relevant terminology to later be defined in det
 * aquifer 
 * water table
 * Evapotranspiration
+* Scenario Planning
