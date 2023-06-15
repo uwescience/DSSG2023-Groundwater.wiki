@@ -22,7 +22,8 @@ Once these are installed in VSCode, and you've done everything in the [SSH setup
 
 * Here's a [tutorial on using VSCode for remote development](https://code.visualstudio.com/docs/remote/ssh)
 * Here's one for [using Jupyter in VSCode](https://code.visualstudio.com/docs/datascience/jupyter-notebooks)
+* Also a couple of guides on Git: [Introduction to Git in VS Code](https://code.visualstudio.com/docs/sourcecontrol/intro-to-git)and [Using Git source control in VS Code](https://code.visualstudio.com/docs/sourcecontrol/overview)
 
-And these things should work seamlessly together.
+And these things should all work seamlessly together!
 
 ***Stay tuned for details on connecting to Jupyter with VSCode on the server!***
