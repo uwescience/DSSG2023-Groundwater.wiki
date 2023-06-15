@@ -11,9 +11,9 @@ AghaKouchak, A., Farahmand, A., Melton, F. S., Teixeira, J., Anderson, M. C., Wa
 
 # Questions I asked ChatGPT and what it had to say: 
 
-*Kim* "How severe is overallocation in the CRB currently?"
+**Kim** "How severe is overallocation in the CRB currently?"
 
-*ChatGPT*:  
+**ChatGPT**
 
 The overallocation of the Colorado River is a significant and pressing issue that poses serious challenges to the long-term sustainability of water resources in the region. Here are some key factors that highlight the severity of the overallocation problem:
 
