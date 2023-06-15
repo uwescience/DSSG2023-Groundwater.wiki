@@ -6,3 +6,4 @@ Here (for now), we will jot down relevant terminology to later be defined in det
 * water table
 * Evapotranspiration
 * Scenario Planning
+* Water budget
