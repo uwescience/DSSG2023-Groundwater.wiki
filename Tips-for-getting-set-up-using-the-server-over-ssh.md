@@ -1,4 +1,4 @@
-## Initial steps
+# Initial steps
 
 You will each receive individual login instructions in a separate (email/slack) message from Akshay.
 
@@ -46,7 +46,7 @@ ssh dssg
 ```
 No password required!
 
-### Copying files to/from the server
+## Copying files to/from the server
 
 With the above access set up, copying individual files to/from your laptop is simple.
 
