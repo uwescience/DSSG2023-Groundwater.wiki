@@ -17,7 +17,7 @@ It is more secure / recommended that you supply a secure passphrase when creatin
 ssh-keygen -f ~/.ssh/id_dssg_server -t ed25519
 ```
 With a passphrase, you will need to "unlock" the key just once after each reboot of your laptop. Run the command below to unlock the key now:
-```
+```bash
 ssh-add ~/.ssh/id_dssg_server
 ```
 
@@ -34,7 +34,7 @@ Host dssg
 
 3. Add your public key to the authorized list on the server:
 
-```
+```bash
 ssh-copy-id -i ~/.ssh/id_dssg_server dssg
 ```
 You will need to provide the password you created for your account on the server now.
