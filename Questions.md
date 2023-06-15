@@ -1,1 +1,1 @@
-Questions for stakeholders & project leads
+1. In the readings, the researchers described GRACE is used for drought monitoring. How do water resources and agricultural decision-makers make decisions based on GRACE data? Do they use the GRACE data in their work?
