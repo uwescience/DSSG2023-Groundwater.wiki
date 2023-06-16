@@ -39,3 +39,6 @@ Complementary Datasets
   * observation based downward radiation products derived using Air Force Weather Agency fields and procedures (Rodell et al. 2004a) replaced the GDAS radiation
 
 
+transient vs. stable records? 
+deviation from mean? how to communicate that to stakeholders? 
+
