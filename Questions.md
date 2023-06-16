@@ -1,4 +1,4 @@
-1. In the readings, the researchers described GRACE is used for drought monitoring. How do water resources and agricultural decision-makers make decisions based on GRACE data? Do they use the GRACE data in their work?
+1. How do water resources and agricultural decision-makers integrate GRACE data in decision-making?
 2. What causes water to move? How does water move?
 3. How hard is it to quantify/measure/predict water evaporation? Is it as simple as computing the missing water?
 4. What "political barriers" are there in climate justice work?
