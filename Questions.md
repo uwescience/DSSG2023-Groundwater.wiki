@@ -23,3 +23,5 @@
 20. What datasets do we need to combine with GRACE for our purposes? 
 + Projected models 
 + Weather data, ie, grid weather data, linking groundwater movement to climate, then adding in projections from weather, population, etc.--what scenarios are we most concerned about? 
++ Projected models 
++ gridded data will required smoothing
