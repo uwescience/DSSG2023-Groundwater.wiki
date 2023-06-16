@@ -18,4 +18,6 @@
 15. What's the spatial and temporal resolution of GRACE and GRACE-FO? How long have they been in service?
 16. Does USGS WatStore system, the Illinois State Water Survey, and published reports have data from wells from CRB? (Regional groundwater fluctuations)
 17. How should we think about quantifying uncertainty with GRACE data? 
-18. Do we need to apply statistical techniques for esimation/smoothing? Which should we use? 
+18. To what degree can uncertainty from GRACE be quantified? Does it vary by region, time period, etc.?
+19. Do we need to apply statistical techniques for esimation/smoothing? Which should we use? 
+20. What datasets do we need to combine with GRACE for our purposes? 
