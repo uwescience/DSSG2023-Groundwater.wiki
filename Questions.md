@@ -17,3 +17,5 @@
 14. Were there any extreme flooding events in the CRB during the time when GRACE data was recorded?
 15. What's the spatial and temporal resolution of GRACE and GRACE-FO? How long have they been in service?
 16. Does USGS WatStore system, the Illinois State Water Survey, and published reports have data from wells from CRB? (Regional groundwater fluctuations)
+17. How should we think about quantifying uncertainty with GRACE data? 
+18. Do we need to apply statistical techniques for esimation/smoothing? Which should we use? 
