@@ -7,12 +7,15 @@ Saving changes:
 git commit -m"commit message"
 git push`
 
-## Log in to Jupyter Hub
-In terminal, type:
+## Jupyter Hub
+In terminal, type this to log in:
 `ssh NETID@neoproterozoic.ess.washington.edu -p 27531`
 
 In browser, type:
 `neoproterozoic.ess.washington.edu/jhub`
+
+In terminal, type to this to exit:
+`exit`
 
 ## Terminal Command
 Make folder: `mkdir folder_name`
