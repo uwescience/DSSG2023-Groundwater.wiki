@@ -29,4 +29,13 @@ Computations
 * GRACE-based estimates of terrestrial water storage variations (ΔTWS) and numerically modeled changes in soil moisture (ΔSM) and snow water equivalent (ΔSWE), groundwater storage variations (ΔGW) were computed as 
  * deltaGW = deltaTWS - (deltaSM +deltaSWE) 
 
-Were there any extreme events of flooding in CRB during the time GRACE data is recorded?
+
+Complementary Datasets
+
+* Soil moisture and snow water equivalent (SWE) were simulated by the Noah (Ek et al. 2003), Common Land Model version 2 (CLM2; Dai et al. 2003), and Mosaic (Koster and Suarez 1996) land surface models driven by the Global Land Data Assimilation System (GLDAS; Rodell et al. 2004a).
+* The baseline meteorological forcing data for the three model simulations was produced by:
+  *  the US National Oceanic and Atmospheric Administration’s (NOAA) Global Data Assimilation System (GDAS) atmospheric analysis system.
+  *  A spatially and temporally downscaled version (Gottschalck et al. 2005) of the NOAA Climate Prediction Center Merged Analysis of Precipitation (CMAP; Xie and Arkin 1997) product replaced the GDAS precipitation; 
+  * observation based downward radiation products derived using Air Force Weather Agency fields and procedures (Rodell et al. 2004a) replaced the GDAS radiation
+
+
