@@ -11,3 +11,4 @@
 11. What is the role of carbon in the hydrological cycle/climate change/etc.?
 12. Need to educate myself more on Earth's energy/energy imbalance -- how is this measured? What does it mean?
 13. How much work has been done on assimilating multiple types of data (to include GRACE) has been done? Where are there areas where the field is lacking?
+14. Were there any extreme flooding events in the CRB during the time when GRACE data was recorded?
