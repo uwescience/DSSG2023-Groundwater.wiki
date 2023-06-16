@@ -41,6 +41,7 @@ Complementary Datasets
 
 
 * * * This paper estimates groundwater storage variability based on remotely sensed terrestrial water storage observations from GRACE. 
+* * * The approach appears to be appropriate for regions larger than about 900,000 km2, based on the results for the Mississippi River basin and its four major sub-basins.
 
 transient vs. stable records? 
 deviation from mean? how to communicate that to stakeholders? 
