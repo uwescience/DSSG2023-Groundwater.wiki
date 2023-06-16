@@ -1,4 +1,4 @@
-## Reading notes
+# Reading notes
 
 Famiglietti, J. S., & Rodell, M. (2013). Water in the Balance. Science, 340(6138), 1300–1301. https://doi.org/10.1126/science.1236460
 
@@ -8,6 +8,11 @@ AghaKouchak, A., Farahmand, A., Melton, F. S., Teixeira, J., Anderson, M. C., Wa
 
 *  To what degree can uncertainty from GRACE be quantified? Does it vary by region, time period, etc.?
 * GRACE is still new--it's crucial that GRACE be combined with other data sources and models for the most useful information. 
+
+Rodell, M., Chen, J., Kato, H., Famiglietti, J. S., Nigro, J., & Wilson, C. R. (2007). Estimating groundwater storage changes in the Mississippi River basin (USA) using GRACE. Hydrogeology Journal, 15(1), 159–166. https://doi.org/10.1007/s10040-006-0103-7
+
+* Do we need to use statistical processes to smooth the data? 
+* Some important points about error and uncertainty with GRACE
 
 # Questions I asked ChatGPT and what it had to say: 
 
