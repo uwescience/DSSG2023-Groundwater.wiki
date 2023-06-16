@@ -1,4 +1,5 @@
 1. How do water resources and agricultural decision-makers integrate GRACE data in decision-making?
+**To do: ask Sameer and Linda to provide specifics about the demands for these data**
 2. What causes water to move? How does water move?
 3. How hard is it to quantify/measure/predict water evaporation? Is it as simple as computing the missing water?
 4. What "political barriers" are there in climate justice work?
