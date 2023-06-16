@@ -21,3 +21,5 @@
 18. To what degree can uncertainty from GRACE be quantified? Does it vary by region, time period, etc.?
 19. Do we need to apply statistical techniques for esimation/smoothing? Which should we use? 
 20. What datasets do we need to combine with GRACE for our purposes? 
++ Projected models 
++ Weather data, ie, grid weather data, linking groundwater movement to climate, then adding in projections from weather, population, etc.--what scenarios are we most concerned about? 
