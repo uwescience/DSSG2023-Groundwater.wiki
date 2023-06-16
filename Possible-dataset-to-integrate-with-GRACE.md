@@ -1,0 +1,2 @@
+* Projected weather data: what are some scenarios in the future based on the 20 years of data
+* National or global data of land use: grided agricultural use in the U.S. (need to think about resolution, interpolation, seasonality)
