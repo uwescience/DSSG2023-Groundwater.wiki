@@ -2,6 +2,7 @@ Here (for now), we will jot down relevant terminology to later be defined in det
 * groundwater
 * freshwater
 * surface water
+* Land water/terrestrial water
 * aquifer 
 * water table
 * Evapotranspiration
@@ -18,3 +19,8 @@ Here (for now), we will jot down relevant terminology to later be defined in det
 * wetting
 * drying 
 * essential climate variables (ECVs)
+* Meteorological drought: deficit in precipitation
+* agricultural drought: deficit in soil moisture
+* hydrological drought: deficit in runoff, groundwater, or total water storage
+* socioeconomic drought: considering water supply, demand, and social response
+* Different perspectives of drought monitoring: meteorological, agricultural, hydrological, and ecological
