@@ -40,6 +40,9 @@
 * GRACE data needs to be analyzed with caution, need to remove potential errors and variations
 * GRACE has been used for grounwater depletion monitoring, accounting and prediction  of global water budget, validating land surface models,drought monitoring, flood monitoring
 
+### Famiglietti and Rodell 2013
+* GRACE is used to monitor drought and flooding, and enables researchers to estimate evapotranspiration
+* GRACE made global hydrologic data available and accesible
 
 
 ## Terms
