@@ -43,16 +43,3 @@
 ### Famiglietti and Rodell 2013
 * GRACE is used to monitor drought and flooding, and enables researchers to estimate evapotranspiration
 * GRACE made global hydrologic data available and accesible
-
-
-## Terms
-
-* Groundwater
-* Surface Water
-* Land water/terrestrial water
-* River discharge
-* Meteorological drought: deficit in precipitation
-* agricultural drought: deficit in soil moisture
-* hydrological drought: deficit in runoff, groundwater, or total water storage
-* socioeconomic drought: considering water supply, demand, and social response 
-* Different perspectives of drought monitoring: meteorological, agricultural, hydrological, and ecological
