@@ -39,6 +39,9 @@ Complementary Datasets
   * observation based downward radiation products derived using Air Force Weather Agency fields and procedures (Rodell et al. 2004a) replaced the GDAS radiation
 * GLDAS ingests satellite- and ground-based observational data products in order to generate optimal fields of land surface states (e.g., soil moisture, snow, surface temperature) and fluxes (e.g., evapotranspiration, ground heat flux).
 
+
+* * * This paper estimates groundwater storage variability based on remotely sensed terrestrial water storage observations from GRACE. 
+
 transient vs. stable records? 
 deviation from mean? how to communicate that to stakeholders? 
 
