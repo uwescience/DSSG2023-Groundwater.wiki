@@ -1,4 +1,5 @@
 1. How do water resources and agricultural decision-makers integrate GRACE data in decision-making?
+13. How much work has been done on assimilating multiple types of data (to include GRACE) has been done? Where are there areas where the field is lacking?
 
 **To do: ask Sameer and Linda to provide specifics about the demands for these data**
 
@@ -13,7 +14,6 @@
 10. "Of the world’s 37 largest aquifer systems, 13 were found to be suffering critical depletion" -- what are these 37? And 13?
 11. What is the role of carbon in the hydrological cycle/climate change/etc.?
 12. Need to educate myself more on Earth's energy/energy imbalance -- how is this measured? What does it mean?
-13. How much work has been done on assimilating multiple types of data (to include GRACE) has been done? Where are there areas where the field is lacking?
 14. Were there any extreme flooding events in the CRB during the time when GRACE data was recorded?
 15. What's the spatial and temporal resolution of GRACE and GRACE-FO? How long have they been in service?
 16. Does USGS WatStore system, the Illinois State Water Survey, and published reports have data from wells from CRB? (Regional groundwater fluctuations)
