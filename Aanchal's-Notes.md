@@ -37,7 +37,7 @@ Complementary Datasets
   *  the US National Oceanic and Atmospheric Administration’s (NOAA) Global Data Assimilation System (GDAS) atmospheric analysis system.
   *  A spatially and temporally downscaled version (Gottschalck et al. 2005) of the NOAA Climate Prediction Center Merged Analysis of Precipitation (CMAP; Xie and Arkin 1997) product replaced the GDAS precipitation; 
   * observation based downward radiation products derived using Air Force Weather Agency fields and procedures (Rodell et al. 2004a) replaced the GDAS radiation
-
+* GLDAS ingests satellite- and ground-based observational data products in order to generate optimal fields of land surface states (e.g., soil moisture, snow, surface temperature) and fluxes (e.g., evapotranspiration, ground heat flux).
 
 transient vs. stable records? 
 deviation from mean? how to communicate that to stakeholders? 
