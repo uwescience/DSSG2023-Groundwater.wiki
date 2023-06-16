@@ -43,3 +43,6 @@
 ### Famiglietti and Rodell 2013
 * GRACE is used to monitor drought and flooding, and enables researchers to estimate evapotranspiration
 * GRACE made global hydrologic data available and accesible
+
+### Gerlak et al. 2021
+* 
