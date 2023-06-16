@@ -25,3 +25,4 @@
 + Weather data, ie, grid weather data, linking groundwater movement to climate, then adding in projections from weather, population, etc.--what scenarios are we most concerned about? 
 + Projected models 
 + gridded data will required smoothing
++ various interpolation schemes
