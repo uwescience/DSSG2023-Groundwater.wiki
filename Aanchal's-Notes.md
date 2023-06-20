@@ -43,6 +43,12 @@ Complementary Datasets
 * * * This paper estimates groundwater storage variability based on remotely sensed terrestrial water storage observations from GRACE. 
 * * * The approach appears to be appropriate for regions larger than about 900,000 km2, based on the results for the Mississippi River basin and its four major sub-basins.
 
-transient vs. stable records? 
-deviation from mean? how to communicate that to stakeholders? 
 
+GLDAS
+
+* soil moisture and snow were simulated by the Global Land Data Assimilation System (GLDAS) 
+* used to isolate groundwater storage anomalies from GRACE water storage data for the Mississippi River basin and its four major sub-basins
+
+REPLACEMENTS IN GLDAS
+The baseline meteorological forcing data for the three model simulations was produced by the US National Oceanic and Atmospheric Administration’s (NOAA) Global Data Assimilation System (GDAS) atmospheric analysis system. 
+* A spatially and temporally downscaled version (Gottschalck et al. 2005) of the NOAA Climate Prediction Center Merged Analysis of Precipitation (CMAP; Xie and Arkin 1997) product replaced the GDAS precipitation; observation based downward radiation products derived using Air Force Weather Agency fields and procedures (Rodell et al. 2004a) replaced the GDAS radiation.
