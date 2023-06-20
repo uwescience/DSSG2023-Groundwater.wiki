@@ -16,4 +16,6 @@ Recreating the Mississippi Paper
    Time series distribution;
    Comparison b/w GRACE and Wells Networks
    
+Things To Present:
+* Description of the datasets; limitations & assumptions
 
