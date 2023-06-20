@@ -17,5 +17,7 @@ Recreating the Mississippi Paper
    Comparison b/w GRACE and Wells Networks
    
 Things To Present:
+* Talk about the problem set 
 * Description of the datasets; limitations & assumptions
+
 
