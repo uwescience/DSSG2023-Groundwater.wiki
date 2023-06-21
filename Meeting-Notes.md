@@ -1,4 +1,4 @@
-06/20
+# 06/20
 
 Things to Consider
 * What new methodological advancements have been made since the Mississippi paper was published? What new methods can we incorporate in our research? Do new methods add any value to this project?
@@ -19,5 +19,10 @@ Recreating the Mississippi Paper
 Things To Present:
 * Talk about the problem set 
 * Description of the datasets; limitations & assumptions
+
+# 6/21 Milestone Meeting
+
+* Try ArcMap to read and process data 
+
 
 
