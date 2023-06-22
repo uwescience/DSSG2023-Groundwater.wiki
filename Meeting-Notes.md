@@ -22,7 +22,12 @@ Things To Present:
 
 # 6/21 Milestone Meeting
 
-* Try ArcMap to read and process data 
+* Try ArcMap to read and process data
+* Building a function file above the Snippet folder after next Tuesday
+* Outline project after Tuesday
+* Produce something to present by Friday
+* First stakeholder meeting with the Nature Conservancy, will talk to Aaron Citron, an environmental lawyer specializing in water rights and subject expertise in CRB. Meeting on 6/30 9-10 am. Have meeting notes ready by 6/29.
+* Maybe meeting Linda on next Wednesday
 
 
 
