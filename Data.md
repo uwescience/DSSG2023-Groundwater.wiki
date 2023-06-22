@@ -1,4 +1,6 @@
-# One way to do it
+# Downloading Datasets from Earthdata
+
+## One way to do it
 1. Register for an account on [https://urs.earthdata.nasa.gov](https://urs.earthdata.nasa.gov). In order to create a profile, you will be prompted to provide a username, password, email address, and data about your title/role/institution. You'll receive an e-mail asking you to confirm account activation, don't forget to click on the link in that e-mail to fully activate your account!
 
 
@@ -40,7 +42,7 @@ $~~~~$
 
 7. The download will begin! :D 
 
-# Downloading through Podaac
+## Downloading through Podaac
 1. Register for an account on [https://urs.earthdata.nasa.gov](https://urs.earthdata.nasa.gov). In order to create a profile, you will be prompted to provide a username, password, email address, and data about your title/role/institution. You'll receive an e-mail asking you to confirm account activation, don't forget to click on the link in that e-mail to fully activate your account!
 
 
@@ -70,3 +72,10 @@ Then, save and close the file using control+o, enter, and then control+w
 $~~~~$
 
 6. Then, download the dataset you want by entering the PO.DAAC Data Subscriber code in step 2 to the terminal. If you want to "download PO.DAAC data once in a while or prefer to do it 'on-demand'", instead of "continuously pulling the latest data from the PO.DAAC archive", change the `subscriber` in the command line to `downloader` and add an end date to the data you want to download. For example, for GRACE data, you can change the command line from `podaac-data-subscriber -c TELLUS_GRAC_L3_CSR_RL06_LND_v04 -d ./data/TELLUS_GRAC_L3_CSR_RL06_LND_v04 --start-date 2002-04-05T00:00:00Z` to `podaac-data-downloader -c TELLUS_GRAC_L3_CSR_RL06_LND_v04 -d ./data/TELLUS_GRAC_L3_CSR_RL06_LND_v04 --start-date 2002-04-05T00:00:00Z --end-date 2017-10-19T00:00:00Z`
+
+# Datasets & Technical Notes 
+
+## GRACE & GRACE-FO 
+
++ GRACE goes until Oct 2017; GRACE FO starts in May 2018 
++ After 2018, they shut the accelerometer off on one of the satellites, resulting in degradation of data quality. 
