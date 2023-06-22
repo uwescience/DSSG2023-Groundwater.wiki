@@ -1,6 +1,6 @@
 # Downloading Datasets from Earthdata
 
-## One way to do it
+## Shell Script (More Time-Consuming; doesn't require python) 
 1. Register for an account on [https://urs.earthdata.nasa.gov](https://urs.earthdata.nasa.gov). In order to create a profile, you will be prompted to provide a username, password, email address, and data about your title/role/institution. You'll receive an e-mail asking you to confirm account activation, don't forget to click on the link in that e-mail to fully activate your account!
 
 
@@ -42,7 +42,7 @@ $~~~~$
 
 7. The download will begin! :D 
 
-## Downloading through Podaac
+## Downloading through Podaac (needs python >= 3.7
 1. Register for an account on [https://urs.earthdata.nasa.gov](https://urs.earthdata.nasa.gov). In order to create a profile, you will be prompted to provide a username, password, email address, and data about your title/role/institution. You'll receive an e-mail asking you to confirm account activation, don't forget to click on the link in that e-mail to fully activate your account!
 
 
