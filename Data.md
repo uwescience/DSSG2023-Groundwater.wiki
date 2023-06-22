@@ -79,3 +79,4 @@ $~~~~$
 
 + GRACE goes until Oct 2017; GRACE FO starts in May 2018 
 + After 2018, they shut the accelerometer off on one of the satellites, resulting in degradation of data quality. 
++ There are 3 processing centers and the documentation suggests averaging all three. 
