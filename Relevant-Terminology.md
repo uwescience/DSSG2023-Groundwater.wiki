@@ -24,3 +24,5 @@ Here (for now), we will jot down relevant terminology to later be defined in det
 * hydrological drought: deficit in runoff, groundwater, or total water storage
 * socioeconomic drought: considering water supply, demand, and social response
 * Different perspectives of drought monitoring: meteorological, agricultural, hydrological, and ecological
+* gravity fields
+* spherical harmonic coefficients
