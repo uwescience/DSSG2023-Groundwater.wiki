@@ -73,6 +73,37 @@ $~~~~$
 
 6. Then, download the dataset you want by entering the PO.DAAC Data Subscriber code in step 2 to the terminal. If you want to "download PO.DAAC data once in a while or prefer to do it 'on-demand'", instead of "continuously pulling the latest data from the PO.DAAC archive", change the `subscriber` in the command line to `downloader` and add an end date to the data you want to download. For example, for GRACE data, you can change the command line from `podaac-data-subscriber -c TELLUS_GRAC_L3_CSR_RL06_LND_v04 -d ./data/TELLUS_GRAC_L3_CSR_RL06_LND_v04 --start-date 2002-04-05T00:00:00Z` to `podaac-data-downloader -c TELLUS_GRAC_L3_CSR_RL06_LND_v04 -d ./data/TELLUS_GRAC_L3_CSR_RL06_LND_v04 --start-date 2002-04-05T00:00:00Z --end-date 2017-10-19T00:00:00Z`
 
+# Commands to download data 
+
+## CSR 
+GRACE CSR 
+
+ podaac-data-downloader -c TELLUS_GRAC_L3_CSR_RL06_LND_v04 -d ~/remoteData/GRACE/TELLUS_GRAC_L3_CSR_RL06_LND_v04 --start-date 2002-04-05T00:00:00Z --end-date 2017-10-19T00:00:00Z
+
+GRACE-FO CSR 
+
+podaac-data-downloader -c TELLUS_GRFO_L3_CSR_RL06.1_LND_v04 -d ~/remoteData/GRACE/TELLUS_GRFO_L3_CSR_RL06.1_LND_v04 --start-date 2018-05-22T00:00:00Z --end-date 2023-06-23T00:00:00Z
+
+## GFZ
+GRACE GFZ
+
+podaac-data-downloader -c TELLUS_GRAC_L3_GFZ_RL06_LND_v04 -d ~/remoteData/GRACE/TELLUS_GRAC_L3_GFZ_RL06_LND_v04 --start-date 2002-04-05T00:00:00Z --end-date 2017-10-19T00:00:00Z
+
+GRACE-FO GFZ 
+
+podaac-data-downloader -c TELLUS_GRFO_L3_GFZ_RL06.1_LND_v04 -d ~/remoteData/GRACE/TELLUS_GRFO_L3_GFZ_RL06.1_LND_v04 --start-date 2018-05-22T00:00:00Z --end-date 2023-06-23T00:00:00Z
+
+
+
+## JPL 
+GRACE JPL 
+
+ podaac-data-downloader -c TELLUS_GRAC_L3_JPL_RL06_LND_v04 -d ~/remoteData/GRACE/TELLUS_GRAC_L3_JPL_RL06_LND_v04 --start-date 2002-04-05T00:00:00Z --end-date 2017-10-19T00:00:00Z
+
+GRACE-FO JPL 
+
+podaac-data-downloader -c TELLUS_GRFO_L3_JPL_RL06.1_LND_v04 -d ~/remoteData/GRACE/TELLUS_GRFO_L3_JPL_RL06.1_LND_v04 --start-date 2018-05-22T00:00:00Z --end-date 2023-06-23T00:00:00Z
+
 # Datasets & Technical Notes 
 
 ## GRACE & GRACE-FO 
