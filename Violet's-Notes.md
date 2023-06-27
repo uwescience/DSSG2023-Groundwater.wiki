@@ -47,6 +47,6 @@
 ## Politics of CRB
 * It seems like there're two camps: lower basin states & upper basin states. What motivates each camp? what interest do they have?
 * How does the order of water rights come to play in negotiating water cuts?
-* If the federal government has to make decisions on cuts instead of the 7 states, how would it alter/set a precedent for the fed & gov's power in water rights?
+* If the federal government has to make decisions on cuts instead of the 7 states, how would it alter/set a precedent for the fed & gov's power in water rights? Is it legal?
 * who would be impacted most by water cut in each state?
 * which state should make the most cut? what arguments are there?
