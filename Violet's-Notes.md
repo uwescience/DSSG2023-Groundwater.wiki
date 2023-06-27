@@ -50,3 +50,6 @@
 * If the federal government has to make decisions on cuts instead of the 7 states, how would it alter/set a precedent for the fed & gov's power in water rights? Is it legal?
 * who would be impacted most by water cut in each state?
 * which state should make the most cut? what arguments are there?
+* How are water rights allocated (in terms of state and also individuals)?
+* What are some of the players in each state? In the drought task force, there are cattlemen, farmer, water management companies, NGO, government near the border of the Colorado River Conservation District that provides water services. Who else? What are the dynamics?
+* 
