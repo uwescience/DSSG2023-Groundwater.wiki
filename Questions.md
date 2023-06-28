@@ -32,3 +32,4 @@
 - How can a dataset with more information about groundwater be useful for policy and legal decisions? 
 - Given that ~80% of usage comes from agriculture, are policy interventions trying to incentivize less water use there? What are the politics around this? How can a dataset about groundwater be useful for water use policy in agriculture? 
 - Do we have information regarding the optimal water usage among states in the Colorado River Basin (CRB) to promote water conservation?
+- What distinctions should we consider between the Upper and Lower Basin?
