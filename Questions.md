@@ -1,5 +1,4 @@
-1. How do water resources and agricultural decision-makers integrate GRACE data in decision-making?
-13. How much work has been done on assimilating multiple types of data (to include GRACE) has been done? Where are there areas where the field is lacking?
+# Overall Questions 
 
 **To do: ask Sameer and Linda to provide specifics about the demands for these data**
 
@@ -26,3 +25,7 @@
 + Projected models 
 + gridded data will required smoothing
 + various interpolation schemes
+
+# Questions for first Stakeholder Meeting (with Aaron Citron)
+- How much work has been done on assimilating multiple types of data (to include GRACE)? In which areas is the field is lacking?
+- How do legal decision-makers integrate GRACE data in decision-making?
