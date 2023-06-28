@@ -34,3 +34,11 @@
 - Do we have information regarding the optimal water usage among states in the Colorado River Basin (CRB) to promote water conservation?
 - What distinctions should we consider between the Upper and Lower Basin?
 - What key environmental justice successes have there been? 
+- Who would be impacted most by water scarcity?
+- What policies are people pushing for to address water scarcity in CRB? How would these new policies influence different groups of people?
+- Can the federal government make decisions on water cuts instead of the 7 states legally? How would it alter/set a precedent for the power dynamic between federal and state governments? What are native tribes' positions in the power dynamic?
+- What narratives/arguments are there in negotiating water cuts between states and the native tribes? How does the order of water rights come to play?
+- How are water rights allocated (in terms of state and also individuals)?
+- What are some of the players in each state? In the drought task force, there are cattlemen, farmer, water management companies, NGO, government near the border of the Colorado River Conservation District that provides water services. Who else? What are the dynamics?
+- Is there hope that the seven states will come up with a solution together to address water scarcity? If not, what are the next steps?
+-  Aaron mentioned in the video that some tribes don't have access to the water they have rights to. Now the Supreme Court has decided the federal government doesn't have an obligation to secure their water, what can they do now?
