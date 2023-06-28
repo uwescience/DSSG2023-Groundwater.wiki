@@ -30,3 +30,4 @@
 - How much work has been done on assimilating multiple types of data (to include GRACE)? In which areas is the field is lacking?
 - How do legal decision-makers integrate GRACE data in decision-making?
 - How can a dataset with more information about groundwater be useful for policy and legal decisions? 
+- Given that ~80% of usage comes from agriculture, are policy interventions trying to incentivize less water use there? How can a dataset about groundwater be useful for water use policy in agriculture? 
