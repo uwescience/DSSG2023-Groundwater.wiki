@@ -52,4 +52,7 @@
 * which state should make the most cut? what arguments are there?
 * How are water rights allocated (in terms of state and also individuals)?
 * What are some of the players in each state? In the drought task force, there are cattlemen, farmer, water management companies, NGO, government near the border of the Colorado River Conservation District that provides water services. Who else? What are the dynamics?
-* 
+* What is prior appropriation system (first in time, first in right)?
+* state primacy/McCarran Amendment (state law control water rights/use, not federal law)
+* Beneficial use (can't hoard water, if hoarding needs to be beneficial to society?)
+* Water courts, colorado has water courts that adjudicate water use & protect water rights
