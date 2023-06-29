@@ -1,0 +1,4 @@
+* [Hydrologic implications of GRACE satellite data in the Colorado River Basin (2015)](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2015WR018090)
+  * Relevance: "study can be used as a template showing how to extend short-term GRACE TWS records and using all available data on storage components of TWS to interpret GRACE data, especially within the context of droughts" 
+* [Water cycle science enabled by the GRACE and GRACE-FO satellite missions (2023)](https://www.nature.com/articles/s44221-022-00005-0)
+  * Relevance: "we review key milestones in satellite gravimetry’s progression from the fringes of hydrology to being a staple of large-scale water cycle and water resources studies"
