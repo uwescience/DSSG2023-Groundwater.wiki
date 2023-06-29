@@ -2,3 +2,8 @@
   * Relevance: "study can be used as a template showing how to extend short-term GRACE TWS records and using all available data on storage components of TWS to interpret GRACE data, especially within the context of droughts" 
 * [Water cycle science enabled by the GRACE and GRACE-FO satellite missions (2023)](https://www.nature.com/articles/s44221-022-00005-0)
   * Relevance: "we review key milestones in satellite gravimetry’s progression from the fringes of hydrology to being a staple of large-scale water cycle and water resources studies"
+* [Water cycle science enabled by the GRACE and GRACE-FO satellite missions (2023)](https://www.nature.com/articles/s44221-022-00005-0)
+  * "we review key milestones in satellite gravimetry’s progression from the fringes of hydrology to being a staple of large-scale water cycle and water resources studies"
+* [GRACE-based estimates of groundwater variations over North America from 2002 to 2017 (2021)](https://www.sciencedirect.com/science/article/pii/S1674984721000835)
+  * Relevance: "Our estimates of monthly GWS changes and their trends can serve as alternative and beneficial input for the sustainable management of groundwater resources in North America"
+* [Evaluating the effectiveness of land and water integrative practices for achieving water sustainability within the Colorado River Basin: perceptions and indicators (2022)](https://www.tandfonline.com/doi/full/10.1080/02508060.2022.2041281)
