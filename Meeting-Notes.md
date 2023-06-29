@@ -1,3 +1,7 @@
+# 06/29
+
+* Finish the charter by the end of this week!
+
 # 06/20
 
 Things to Consider
