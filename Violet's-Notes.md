@@ -57,3 +57,11 @@
 * Beneficial use (can't hoard water, if hoarding needs to be beneficial to society?)
 * Water courts, colorado has water courts that adjudicate water use & protect water rights
 * Winters v. US ensured water rights for native tribes. Aaron mentioned some tribes don't have access to water. Now the Supreme Court has decided the federal government don't have obligation to enforce their water rights, what can they do now?
+* In Linda's paper, we can see that the distribution of dewatered pumps after sustainability goal is met is not uniformly distributed across space, but by subbasin. How can this be applied in the CRB scenario? 
+> What spatial lens should we be mindful when examining CRB (state, tribes, and municipals close to the river)?
+> Who is included in the conversation/involved in policy drafting/covered by new policy and who is not?
+> Who will be most disadvantaged and how (lack of political power, financial savings, news outlet, access to deeper well)
+> How does uncoordinated sustainability plan affect groundwater recharge?
+> How are the locally sustainability metrics discussed and established? Why would people make sustainability metrics that does not prevent dewatered wells/pumps?
+ 
+
