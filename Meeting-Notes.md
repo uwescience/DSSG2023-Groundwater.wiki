@@ -1,3 +1,9 @@
+#07/05
+
+* Documentation: PyDoc
+* Satellite Image Data: Ask stakeholders to understand how we can incorporate it?
+* Brainstorm main questions of interest with Linda tom
+
 # 06/29
 
 * Finish the charter by the end of this week!
