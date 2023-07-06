@@ -33,3 +33,7 @@ Declining Water Levels in Reservoirs: The overallocation issue is evident in the
 Environmental Concerns: Overallocation of the Colorado River has detrimental effects on the basin's ecosystems and wildlife. Reduced flows and altered water levels can disrupt habitats, impact native species, and lead to the degradation of riparian areas. Maintaining adequate flows is crucial for preserving the ecological balance and biodiversity of the region.
 
 To address the seriousness of the overallocation problem, stakeholders in the basin are actively working on various water management strategies. These include conservation measures, water recycling and reuse, enhanced water efficiency, and exploring additional water sources. Collaborative efforts among the basin states, Native American tribes, and other stakeholders aim to find sustainable solutions to ensure the equitable and responsible use of Colorado River water resources.
+
+# Notes from Workshops 
+
+The slides from the reproducible research workshop have some helpful content. In particular, I thought the sections about data storage were useful. (link: https://docs.google.com/presentation/d/1L0yEDWwzMWiQl49VYKaFo5hTv6qhdXurstVIF5UDntw/edit#slide=id.g7e36063d48_0_58). We could actually potentially store a dataset (maybe a tabular dataset from the output of our pipeline) in addition to our pipeline, for just the CRB. This could be really useful. 
