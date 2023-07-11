@@ -111,3 +111,11 @@ podaac-data-downloader -c TELLUS_GRFO_L3_JPL_RL06.1_LND_v04 -d ~/remoteData/GRAC
 + GRACE goes until Oct 2017; GRACE FO starts in May 2018 
 + After 2018, they shut the accelerometer off on one of the satellites, resulting in degradation of data quality. 
 + There are 3 processing centers and the documentation suggests averaging all three. 
+
+Questions with GRACE data: 
+
+* What's the difference between Mascon solution data and spherical harmonic solution?
+* When should we apply the scale factor?
+* What does uncertainty mean?
+* How should we think about aggregating over a region？
+* Do we still need to average over different processing centers for Mascon data?
