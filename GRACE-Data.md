@@ -1,4 +1,4 @@
-* What's the difference between Mascon data and land data?
+* What's the difference between Mascon solution data and spherical harmonic solution?
 * When should we apply the scale factor?
 * What does uncertainty mean?
 * How should we think about aggregating over a region？
