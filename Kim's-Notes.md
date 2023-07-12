@@ -39,3 +39,23 @@ To address the seriousness of the overallocation problem, stakeholders in the ba
 The slides from the reproducible research workshop have some helpful content. In particular, I thought the sections about data storage were useful. (link: https://docs.google.com/presentation/d/1L0yEDWwzMWiQl49VYKaFo5hTv6qhdXurstVIF5UDntw/edit#slide=id.g7e36063d48_0_58). We could actually potentially store a dataset (maybe a tabular dataset from the output of our pipeline) in addition to our pipeline, for just the CRB. This could be really useful. 
 
 # Addressing Issues about GRACE/GRACE-(FO)
+
+Questions with GRACE data:
+
+1. What's the difference between Mascon solution data and spherical harmonic solution?
+
+Both of these methods are used to estimate gravity field estimates. Satellites like GRACE measure the Earth's gravitational field, which is determined by density of Earth at a given point. The satellites can detect changes in the Earth's gravitational field, which can then be used to measure density/mass. Since we know a lot about Earth's other processes such as land mass and their time scales, the satellites can provide us information about gravity anomalies on the Earth which can then be used to say something about mass anomalies. See this link for a helpful explanation: https://podaac.jpl.nasa.gov/gravity#:~:text=Gravity%20is%20the%20field%20around,glacial%20melt%2C%20droughts%20or%20geodesy. 
+
+Mascon's and spherical harmonic solution: 
+
+Both of these are processes for producing estimates. "Mass Concentration blocks (mascons) are another form of gravity field basis function. The “mascon” make the implementing of geophysical constraints much easier and is a much more rigorous approach comparing with the standard spherical harmonic approach of empirical post-processing filtering[27](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6370800/#CR27),[28](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6370800/#CR28)."
+
+you use a spherical harmonic series to model the non-perfect spherical parts of the Earth, ie, a mountain range can't be expressed in a functional form. 
+
+
+
+
+When should we apply the scale factor?
+What does uncertainty mean?
+How should we think about aggregating over a region？
+Do we still need to average over different processing centers for Mascon data?
