@@ -122,5 +122,11 @@ Questions with GRACE data:
   - The mascon solutions use 3 degree resolution of mass concentration blocks as a starting point to derive surface mass. To get finer resolution, they applied a hydrology model at 0.5 degree resolution and derived a set of global gain factors. This gain factor should be applied to data over land. It is not suitable to be used for mountain glaciers or ice sheets. 
   - More official documentation on the gain factors and instructions on how to apply them can be found [here](https://grace.jpl.nasa.gov/data/get-data/jpl_global_mascons/). A step by step use case of using mascon solutions and applying gain factors can be found in the Appendix A section (starting on page 44) of the [user handbook](https://deotb6e7tfubr.cloudfront.net/s3-edaf5da92e0ce48fb61175c28b67e95d/podaac-ops-cumulus-docs.s3.us-west-2.amazonaws.com/gracefo/open/docs/GRACE-FO_L3_Handbook_JPL.pdf?A-userid=None&Expires=1689206453&Signature=dA7-n3M4RBHPOKqnq5fLuHViTQMSNvaiggKD5xOT4IlTH91jswki8b9viLYAemwFA1w-Vf4~mTUpf2j2Ts9we0B0f0PS0-GiQv3-CkFbMBVDIclOQpk44GbPzqTmOYAYOjaIs9Gv3Xjp8Ye-Eq1KM3pnKL3vXhg6JPE4aLW-nh4lKcm7hSRmBf1kZcSGoUhMSAuD5fkpU5JMbOTPUIFOvzHK3tihZfkd4JwKw2fhXtNNc2HrAVxWGWpAAXedF86vPTpb0iHXRpICElJ3egu2CAe8tVf~MdCsFHLv2sCrwB17ES-vhzJFY2s7-pBs4l21BLMjO~6oBVYQYV8Jy5xWdA__&Key-Pair-Id=K353YVLLPST7AQ).
 * What does uncertainty mean?
+
+    - From the website: Over land, the formal uncertainty is scaled to roughly match uncertainty estimates that we derive using methods described in [Wahr et al., (2006)](http://dx.doi.org/10.1029/2005GL025305). The provided estimates of uncertainty are regarded to be conservative. Since we implement a Kalman filter in our solution process to link adjacent months together temporally, monthly solutions both at the very beginning and end of the time series have slightly larger uncertainties than monthly solutions in the middle of the time series. 
+
+Other relevant paper: https://agupubs.onlinelibrary.wiley.com/doi/10.1002/2016WR019344 
+
+
 * How should we think about aggregating over a region？
 * Do we still need to average over different processing centers for Mascon data?
