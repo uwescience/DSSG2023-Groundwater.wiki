@@ -115,6 +115,8 @@ podaac-data-downloader -c TELLUS_GRFO_L3_JPL_RL06.1_LND_v04 -d ~/remoteData/GRAC
 Questions with GRACE data: 
 
 * What's the difference between Mascon solution data and spherical harmonic solution?
+- Spherical harmonic solutions are used to account for the Earth not being perfectly spherical and oblate. MassCon solutions bin the earth into a grid and by binning you can get more precise measurements within the bin. So use mascon data for more granular analysis. 
+
 * When should we apply the scale factor?
 * What does uncertainty mean?
 * How should we think about aggregating over a region？
