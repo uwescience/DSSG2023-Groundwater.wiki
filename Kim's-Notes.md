@@ -37,3 +37,5 @@ To address the seriousness of the overallocation problem, stakeholders in the ba
 # Notes from Workshops 
 
 The slides from the reproducible research workshop have some helpful content. In particular, I thought the sections about data storage were useful. (link: https://docs.google.com/presentation/d/1L0yEDWwzMWiQl49VYKaFo5hTv6qhdXurstVIF5UDntw/edit#slide=id.g7e36063d48_0_58). We could actually potentially store a dataset (maybe a tabular dataset from the output of our pipeline) in addition to our pipeline, for just the CRB. This could be really useful. 
+
+# Addressing Issues about GRACE/GRACE-(FO)
