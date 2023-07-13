@@ -57,5 +57,10 @@ you use a spherical harmonic series to model the non-perfect spherical parts of 
 
 When should we apply the scale factor?
 What does uncertainty mean?
+
+From the 2006 paper (https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2005GL025305): [4] Suppose the goal is to use GRACE mass variations to assess a regional water storage model. The GRACE results would be interpreted as estimates of total water storage variability. The errors in those estimates fall into two categories: (i) those due to errors in the monthly GRACE gravity field solutions; (ii) those due to changes in the true monthly mass averages caused by things other than continental water storage. Measurement and processing errors contribute to (i). Contributions to (ii) could include gravity signals caused, for example, by unmodeled mass variations in the Earth's interior.
+
+
+
 How should we think about aggregating over a region？
 Do we still need to average over different processing centers for Mascon data?
