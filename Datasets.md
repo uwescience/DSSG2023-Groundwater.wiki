@@ -1,6 +1,8 @@
 > **GRACE Data**
 * Longname: JPL GRACE and GRACE-FO Mascon Ocean, Ice, and Hydrology Equivalent Water Height Coastal Resolution Improvement (CRI) Filtered Release 06.1 Version 03
 * Codename: TELLUS_GRAC-GRFO_MASCON_CRI_GRID_RL06.1_V3
+* Path: 
+Path: `remoteData/GRACE_MASCON/data`
 * Resolution:
   * Spatial: 0.5° x 0.5°
   * Temporal: Monthly
@@ -14,9 +16,17 @@
   * Start/Stop Date -- 2002-Apr-04 to Present
 * Resource: [http://grace.jpl.nasa.gov/data/get-data/jpl_global_mascons/](http://grace.jpl.nasa.gov/data/get-data/jpl_global_mascons/)
 
+
+
+
+***
+
+
+
 > **GLDAS Data**
 * Longname: GLDAS Noah Land Surface Model L4 monthly 0.25 x 0.25 degree V2.1
 * Codename: GLDAS_NOAH025_M
+* Path: `remoteData/GLDAS/NOAH_monthly_L4/`
 * Resolution:
   * Spatial: 0.25° x 0.25°
   * Temporal: Monthly
@@ -35,3 +45,22 @@
   * Version -- `2.1`
   * Start/Stop Date -- 2000-01-01 to  2023-03-31
 * Resource: [https://hydro1.gesdisc.eosdis.nasa.gov/data/GLDAS/GLDAS_NOAH025_M.2.1/doc/README_GLDAS2.pdf](https://hydro1.gesdisc.eosdis.nasa.gov/data/GLDAS/GLDAS_NOAH025_M.2.1/doc/README_GLDAS2.pdf)
+
+
+***
+
+
+> **Groundwater Percentile Data**
+* Longname: Groundwater and Soil Moisture Conditions from GRACE and GRACE-FO Data Assimilation L4 7-days 0.125 x 0.125 degree U.S. V4.0
+* Codename: GRACEDADM_CLSM0125US_7D
+* Path: `remoteData/GRACE_7DAY/`
+* Resolution:
+  * Spatial: 0.125° x 0.125°
+  * Temporal: 7-day
+* Variables: `['gws_inst', 'rtzsm_inst', 'sfsm_inst']`
+* Units, respectively: `['percentile', 'percentile', 'percentile']`
+* Details:
+  * Format -- `netCDF`
+  * Version -- `4.0`
+  * Start/Stop Date -- 2002-04-01 to  2023-03-05
+* Resource: [https://hydro1.gesdisc.eosdis.nasa.gov/data/GRACEDA/GRACEDADM_CLSM0125US_7D.4.0/doc/README_GRACEDADM4.pdf](https://hydro1.gesdisc.eosdis.nasa.gov/data/GRACEDA/GRACEDADM_CLSM0125US_7D.4.0/doc/README_GRACEDADM4.pdf)
