@@ -60,6 +60,10 @@ What does uncertainty mean?
 
 From the 2006 paper (https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2005GL025305): [4] Suppose the goal is to use GRACE mass variations to assess a regional water storage model. The GRACE results would be interpreted as estimates of total water storage variability. The errors in those estimates fall into two categories: (i) those due to errors in the monthly GRACE gravity field solutions; (ii) those due to changes in the true monthly mass averages caused by things other than continental water storage. Measurement and processing errors contribute to (i). Contributions to (ii) could include gravity signals caused, for example, by unmodeled mass variations in the Earth's interior.
 
+This is an interesting and important point about benchmarking GRACE data to "groundtruth" from the same paper: 
+
+[8] It is difficult, at present, to use ground truth to validate GRACE mass estimates. It is not clear there is any place where monthly variations of vertically integrated mass, averaged over the area of a GRACE footprint (probably at least 106 km2 given the present GRACE accuracy levels), are monitored well enough. Fortunately, the physics that relates the GRACE observables (orbital motion) to the end products (mass anomalies) is well known, following from Newton's law of gravity and the second law of motion. This reduces the need for validation, and makes it feasible to construct error estimates using only the GRACE fields. Our method is an extension of that described by [Wahr et al. [2004]](https://agupubs.onlinelibrary.wiley.com/doi/full/10.1029/2005GL025305#grl21084-bib-0005).
+
 
 
 How should we think about aggregating over a region？
