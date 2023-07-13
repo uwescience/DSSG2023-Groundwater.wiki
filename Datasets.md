@@ -1,6 +1,9 @@
 > **GRACE Data**
 * Longname: JPL GRACE and GRACE-FO Mascon Ocean, Ice, and Hydrology Equivalent Water Height Coastal Resolution Improvement (CRI) Filtered Release 06.1 Version 03
 * Codename: TELLUS_GRAC-GRFO_MASCON_CRI_GRID_RL06.1_V3
+* Resolution:
+  * Spatial: 0.5° x 0.5°
+  * Temporal: Monthly
 * Variables: `['lwe_thickness', 'uncertainty', 'lat_bounds', 'lon_bounds',
        'time_bounds', 'land_mask', 'scale_factor', 'mascon_ID']`
   * Units, respectively: `[cm, cm, degrees_north, degrees_east, N/A, binary, dimensionless, N/A]`
@@ -14,8 +17,8 @@
 > **GLDAS Data**
 * Longname: GLDAS Noah Land Surface Model L4 monthly 0.25 x 0.25 degree V2.1
 * Codename: GLDAS_NOAH025_M
-* Granularity
-  * Spatial: 0.25 ° x 0.25 °
+* Resolution:
+  * Spatial: 0.25° x 0.25°
   * Temporal: Monthly
 * Variables: `['time_bnds', 'Swnet_tavg', 'Lwnet_tavg', 'Qle_tavg', 'Qh_tavg',
        'Qg_tavg', 'Snowf_tavg', 'Rainf_tavg', 'Evap_tavg', 'Qs_acc', 'Qsb_acc',
