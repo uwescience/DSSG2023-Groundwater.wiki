@@ -1,5 +1,6 @@
-> GRACE Data
-* Long/codename: TELLUS_GRAC-GRFO_MASCON_CRI_GRID_RL06.1_V3
+> **GRACE Data**
+* Longname: JPL GRACE and GRACE-FO Mascon Ocean, Ice, and Hydrology Equivalent Water Height Coastal Resolution Improvement (CRI) Filtered Release 06.1 Version 03
+* Codename: TELLUS_GRAC-GRFO_MASCON_CRI_GRID_RL06.1_V3
 * Variables: `['lwe_thickness', 'uncertainty', 'lat_bounds', 'lon_bounds',
        'time_bounds', 'land_mask', 'scale_factor', 'mascon_ID']`
   * Units, respectively: `[cm, cm, degrees_north, degrees_east, N/A, binary, dimensionless, N/A]`
@@ -9,3 +10,25 @@
   * Processing Level -- 3
   * Start/Stop Date -- 2002-Apr-04 to Present
 * Resource: [http://grace.jpl.nasa.gov/data/get-data/jpl_global_mascons/](http://grace.jpl.nasa.gov/data/get-data/jpl_global_mascons/)
+
+> **GLDAS Data**
+* Longname: GLDAS Noah Land Surface Model L4 monthly 0.25 x 0.25 degree V2.1
+* Codename: GLDAS_NOAH025_M
+* Granularity
+  * Spatial: 0.25 ° x 0.25 °
+  * Temporal: Monthly
+* Variables: `['time_bnds', 'Swnet_tavg', 'Lwnet_tavg', 'Qle_tavg', 'Qh_tavg',
+       'Qg_tavg', 'Snowf_tavg', 'Rainf_tavg', 'Evap_tavg', 'Qs_acc', 'Qsb_acc',
+       'Qsm_acc', 'AvgSurfT_inst', 'Albedo_inst', 'SWE_inst', 'SnowDepth_inst',
+       'SoilMoi0_10cm_inst', 'SoilMoi10_40cm_inst', 'SoilMoi40_100cm_inst',
+       'SoilMoi100_200cm_inst', 'SoilTMP0_10cm_inst', 'SoilTMP10_40cm_inst',
+       'SoilTMP40_100cm_inst', 'SoilTMP100_200cm_inst', 'PotEvap_tavg',
+       'ECanop_tavg', 'Tveg_tavg', 'ESoil_tavg', 'RootMoist_inst',
+       'CanopInt_inst', 'Wind_f_inst', 'Rainf_f_tavg', 'Tair_f_inst',
+       'Qair_f_inst', 'Psurf_f_inst', 'SWdown_f_tavg', 'LWdown_f_tavg']`
+  * Units, respectively: `['N/A', 'W m-2', 'W m-2', 'W m-2', 'W m-2', 'W m-2', 'kg m-2 s-1', 'kg m-2 s-1', 'kg m-2 s-1', 'kg m-2', 'kg m-2', 'kg m-2', 'K', '%', 'kg m-2', 'm', 'kg m-2', 'kg m-2', 'kg m-2', 'kg m-2', 'K', 'K', 'K', 'K', 'W m-2', 'W m-2', 'W m-2', 'W m-2', 'kg m-2', 'kg m-2', 'm s-1', 'kg m-2 s-1', 'K', 'kg kg-1', 'Pa', 'W m-2', 'W m-2']`
+* Details:
+  * Format -- `netCDF`
+  * Version -- `2.1`
+  * Start/Stop Date -- 2000-01-01 to  2023-03-31
+* Resource: [https://hydro1.gesdisc.eosdis.nasa.gov/data/GLDAS/GLDAS_NOAH025_M.2.1/doc/README_GLDAS2.pdf](https://hydro1.gesdisc.eosdis.nasa.gov/data/GLDAS/GLDAS_NOAH025_M.2.1/doc/README_GLDAS2.pdf)
