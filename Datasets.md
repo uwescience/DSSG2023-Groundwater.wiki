@@ -72,6 +72,7 @@ Path: `remoteData/GRACE_MASCON/data`
 
 # Processed Data
 > `grace_df.csv`
+  * Shape: `10165658` rows x `5` columns
   * Description: **TELLUS_GRAC-GRFO_MASCON_CRI_GRID_RL06.1_V3 data read into DataFrame (NaN values removed) with added column for Point variable**
   * Dataset: TELLUS_GRAC-GRFO_MASCON_CRI_GRID_RL06.1_V3
   * Columns: `["time", "lat", "lon", "lwe_thickness", "point"]`
@@ -80,6 +81,7 @@ Path: `remoteData/GRACE_MASCON/data`
 ***
 
 > `grace_crb_df.csv`
+  * Shape: `23146` rows x `5` columns
   * Description: **TELLUS_GRAC-GRFO_MASCON_CRI_GRID_RL06.1_V3 data read into DataFrame (NaN values removed) with added column for Point variable, subsetted to include only points within the Colorado River Basin**
   * Dataset: TELLUS_GRAC-GRFO_MASCON_CRI_GRID_RL06.1_V3
   * Columns: `["time", "lat", "lon", "lwe_thickness", "point"]`
