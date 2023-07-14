@@ -1,3 +1,4 @@
+# Core Datasets
 > **GRACE Data**
 * Longname: JPL GRACE and GRACE-FO Mascon Ocean, Ice, and Hydrology Equivalent Water Height Coastal Resolution Improvement (CRI) Filtered Release 06.1 Version 03
 * Codename: TELLUS_GRAC-GRFO_MASCON_CRI_GRID_RL06.1_V3
@@ -64,3 +65,19 @@ Path: `remoteData/GRACE_MASCON/data`
   * Version -- `4.0`
   * Start/Stop Date -- 2002-04-01 to  2023-03-05
 * Resource: [https://hydro1.gesdisc.eosdis.nasa.gov/data/GRACEDA/GRACEDADM_CLSM0125US_7D.4.0/doc/README_GRACEDADM4.pdf](https://hydro1.gesdisc.eosdis.nasa.gov/data/GRACEDA/GRACEDADM_CLSM0125US_7D.4.0/doc/README_GRACEDADM4.pdf)
+
+
+
+
+
+# Processed Data
+> `gldas_df.csv`
+  * Description: **GLDAS_NOAH025_M data read into DataFrame with added column for Point variable**
+  * Dataset: GLDAS_NOAH025_M
+  * Columns: `["time", "lat", "lon", "SWE_inst", "SoilMoi0_10cm_inst", "point"]`
+  * Path: `remoteData/CSV/`
+> `gldas_crb_df.csv`
+  * Description: **GLDAS_NOAH025_M data read into DataFrame with added column for Point variable, subsetted to include only points within the Colorado River Basin**
+  * Dataset: GLDAS_NOAH025_M
+  * Columns: `["time", "lat", "lon", "SWE_inst", "SoilMoi0_10cm_inst", "point"]`
+  * Path: `remoteData/CSV/`
