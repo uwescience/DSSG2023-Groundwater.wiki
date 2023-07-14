@@ -116,6 +116,7 @@ Path: `remoteData/GRACE_MASCON/data`
 ***
 
 > `gldas_crb_df.csv`
+  * Shape: `638352` rows x `6` columns
   * Description: **GLDAS_NOAH025_M data read into DataFrame (NaN values removed) with added column for Point variable, subsetted to include only points within the Colorado River Basin**
   * Dataset: GLDAS_NOAH025_M
   * Columns: `["time", "lat", "lon", "SWE_inst", "SoilMoi0_10cm_inst", "point"]`
