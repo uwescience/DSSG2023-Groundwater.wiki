@@ -71,13 +71,32 @@ Path: `remoteData/GRACE_MASCON/data`
 
 
 # Processed Data
+> `grace_df.csv`
+  * Description: **TELLUS_GRAC-GRFO_MASCON_CRI_GRID_RL06.1_V3 data read into DataFrame (NaN values removed) with added column for Point variable**
+  * Dataset: TELLUS_GRAC-GRFO_MASCON_CRI_GRID_RL06.1_V3
+  * Columns: `["time", "lat", "lon", "lwe_thickness", "point"]`
+  * Path: `remoteData/CSV/`
+
+***
+
+> `grace_crb_df.csv`
+  * Description: **TELLUS_GRAC-GRFO_MASCON_CRI_GRID_RL06.1_V3 data read into DataFrame (NaN values removed) with added column for Point variable, subsetted to include only points within the Colorado River Basin**
+  * Dataset: TELLUS_GRAC-GRFO_MASCON_CRI_GRID_RL06.1_V3
+  * Columns: `["time", "lat", "lon", "lwe_thickness", "point"]`
+  * Path: `remoteData/CSV/`
+
+***
+
 > `gldas_df.csv`
-  * Description: **GLDAS_NOAH025_M data read into DataFrame with added column for Point variable**
+  * Description: **GLDAS_NOAH025_M data read into DataFrame (NaN values removed) with added column for Point variable**
   * Dataset: GLDAS_NOAH025_M
   * Columns: `["time", "lat", "lon", "SWE_inst", "SoilMoi0_10cm_inst", "point"]`
   * Path: `remoteData/CSV/`
+
+***
+
 > `gldas_crb_df.csv`
-  * Description: **GLDAS_NOAH025_M data read into DataFrame with added column for Point variable, subsetted to include only points within the Colorado River Basin**
+  * Description: **GLDAS_NOAH025_M data read into DataFrame (NaN values removed) with added column for Point variable, subsetted to include only points within the Colorado River Basin**
   * Dataset: GLDAS_NOAH025_M
   * Columns: `["time", "lat", "lon", "SWE_inst", "SoilMoi0_10cm_inst", "point"]`
   * Path: `remoteData/CSV/`
