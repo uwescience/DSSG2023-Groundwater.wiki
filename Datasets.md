@@ -5,7 +5,7 @@
 * Path: 
 Path: `remoteData/GRACE_MASCON/data`
 * Resolution:
-  * Spatial: 0.5° x 0.5°
+  * Spatial: `0.5° x 0.5°`
   * Temporal: Monthly
 * Variables: `['lwe_thickness', 'uncertainty', 'lat_bounds', 'lon_bounds',
        'time_bounds', 'land_mask', 'scale_factor', 'mascon_ID']`
@@ -29,7 +29,7 @@ Path: `remoteData/GRACE_MASCON/data`
 * Codename: GLDAS_NOAH025_M
 * Path: `remoteData/GLDAS/NOAH_monthly_L4/`
 * Resolution:
-  * Spatial: 0.25° x 0.25°
+  * Spatial: `0.25° x 0.25°`
   * Temporal: Monthly
 * Variables: `['time_bnds', 'Swnet_tavg', 'Lwnet_tavg', 'Qle_tavg', 'Qh_tavg',
        'Qg_tavg', 'Snowf_tavg', 'Rainf_tavg', 'Evap_tavg', 'Qs_acc', 'Qsb_acc',
@@ -56,7 +56,7 @@ Path: `remoteData/GRACE_MASCON/data`
 * Codename: GRACEDADM_CLSM0125US_7D
 * Path: `remoteData/GRACE_7DAY/`
 * Resolution:
-  * Spatial: 0.125° x 0.125°
+  * Spatial: `0.125° x 0.125°`
   * Temporal: 7-day
 * Variables: `['gws_inst', 'rtzsm_inst', 'sfsm_inst']`
 * Units, respectively: `['percentile', 'percentile', 'percentile']`
@@ -73,7 +73,7 @@ Path: `remoteData/GRACE_MASCON/data`
 # Processed Data
 > `grace_df.csv`
   * Shape: `10165658` rows x `5` columns
-  * Size: 1006M
+  * Size: `1006M`
   * Description: **TELLUS_GRAC-GRFO_MASCON_CRI_GRID_RL06.1_V3 data read into DataFrame (NaN values removed) with added column for Point variable**
   * Dataset: TELLUS_GRAC-GRFO_MASCON_CRI_GRID_RL06.1_V3
   * Columns: `["time", "lat", "lon", "lwe_thickness", "point"]`
@@ -83,7 +83,7 @@ Path: `remoteData/GRACE_MASCON/data`
 
 > `grace_crb_df.csv`
   * Shape: `23146` rows x `5` columns
-  * Size: 2.3M
+  * Size: `2.3M`
   * Description: **TELLUS_GRAC-GRFO_MASCON_CRI_GRID_RL06.1_V3 data read into DataFrame (NaN values removed) with added column for Point variable, subsetted to include only points within the Colorado River Basin**
   * Dataset: TELLUS_GRAC-GRFO_MASCON_CRI_GRID_RL06.1_V3
   * Columns: `["time", "lat", "lon", "lwe_thickness", "point"]`
@@ -93,7 +93,7 @@ Path: `remoteData/GRACE_MASCON/data`
 
 > `grace_crbstates_df.csv`
   * Shape: `69764` rows x `5` columns
-  * Size: 7.0M
+  * Size: `7.0M`
   * Description: **TELLUS_GRAC-GRFO_MASCON_CRI_GRID_RL06.1_V3 data read into DataFrame (NaN values removed) with added column for Point variable, subsetted to include only points within the 7 states in the Colorado River Basin**
   * Dataset: TELLUS_GRAC-GRFO_MASCON_CRI_GRID_RL06.1_V3
   * Columns: `["time", "lat", "lon", "lwe_thickness", "point"]`
@@ -103,7 +103,7 @@ Path: `remoteData/GRACE_MASCON/data`
 
 > `grace_crbtribalnations_df.csv`
   * Shape: `3586` rows x `5` columns
-  * Size: 360K
+  * Size: `360K`
   * Description: **TELLUS_GRAC-GRFO_MASCON_CRI_GRID_RL06.1_V3 data read into DataFrame (NaN values removed) with added column for Point variable, subsetted to include only points within the 31 Tribal Nations within the Colorado River Basin**
   * Dataset: TELLUS_GRAC-GRFO_MASCON_CRI_GRID_RL06.1_V3
   * Columns: `["time", "lat", "lon", "lwe_thickness", "point"]`
@@ -113,7 +113,7 @@ Path: `remoteData/GRACE_MASCON/data`
 
 > `gldas_df.csv`
   * Shape: ?
-  * Size: 11G
+  * Size: `11G`
   * Description: **GLDAS_NOAH025_M data read into DataFrame (NaN values removed) with added column for Point variable**
   * Dataset: GLDAS_NOAH025_M
   * Columns: `["time", "lat", "lon", "SWE_inst", "SoilMoi0_10cm_inst", "point"]`
@@ -123,7 +123,7 @@ Path: `remoteData/GRACE_MASCON/data`
 
 > `gldas_crb_df.csv`
   * Shape: `638352` rows x `6` columns
-  * Size: 47M
+  * Size: `47M`
   * Description: **GLDAS_NOAH025_M data read into DataFrame (NaN values removed) with added column for Point variable, subsetted to include only points within the Colorado River Basin**
   * Dataset: GLDAS_NOAH025_M
   * Columns: `["time", "lat", "lon", "SWE_inst", "SoilMoi0_10cm_inst", "point"]`
